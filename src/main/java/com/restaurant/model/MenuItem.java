@@ -13,15 +13,15 @@ public abstract class MenuItem {
     protected MenuItem(String id, String name, BigDecimal price) {
 
         if (id == null || id.isBlank()) {
-            throw new IllegalArgumentException("Item ID cannot be empty.");
+            throw new InvalidMenuItemException("Item ID cannot be empty.");
         }
 
         if (name == null || name.isBlank()) {
-            throw new IllegalArgumentException("Item name cannot be empty.");
+            throw new InvalidMenuItemException("Item name cannot be empty.");
         }
 
         if (price == null || price.signum() <= 0) {
-            throw new IllegalArgumentException("Price must be positive.");
+            throw new InvalidMenuItemException("Price must be positive.");
         }
 
         this.id = id;

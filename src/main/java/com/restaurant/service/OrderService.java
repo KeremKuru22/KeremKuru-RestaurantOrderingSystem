@@ -16,6 +16,9 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
+import com.restaurant.payment.Payment;
+import com.restaurant.payment.PaymentStrategy;
+
 public class OrderService {
 
     private final Menu menu;
@@ -103,5 +106,11 @@ public class OrderService {
 
     public List<Order> getOrders() {
         return List.copyOf(orders.values());
+    }
+
+    public Payment payOrder(String orderId,
+                        PaymentStrategy strategy) {
+
+    return getOrder(orderId).pay(strategy);
     }
 }

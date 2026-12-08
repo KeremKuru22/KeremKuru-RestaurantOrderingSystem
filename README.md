@@ -205,6 +205,16 @@ code coverage.
 Git and GitHub are used to maintain an incremental
 development history with meaningful commit messages.
 
+
+## UML Class Diagram
+
+![Restaurant Ordering System UML](docs/restaurant-UML.png)
+
+The diagram represents the final class structure,
+inheritance relationships, payment strategies,
+factory structure, and custom exception hierarchy.
+
+
 ## Author
 
 Kerem Kuru
